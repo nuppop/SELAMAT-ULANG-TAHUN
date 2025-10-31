@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surat Ulang Tahun untuk Ippang Turner</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --paper: #f7efe2;
+      --ink: #3a2f2f;
+      --accent: #9b5f4d;
+    }
+
+    body {
+      height: 100vh;
+      margin: 0;
+      background: var(--paper);
+      font-family: "Libre Baskerville", serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      background-image: url('https://i.ibb.co/mvMSbYq/old-paper-texture.jpg');
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      animation: fadeIn 1.2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    .letter {
+      background: rgba(255,255,255,0.7);
+      border-radius: 16px;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+      padding: 40px;
+      max-width: 700px;
+      text-align: center;
+      border: 1px solid rgba(0,0,0,0.1);
+      animation: zoomIn 1.2s ease forwards;
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.95); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    h1 {
+      font-family: "Dancing Script", cursive;
+      color: var(--accent);
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: var(--ink);
+      font-size: 20px;
+      line-height: 1.6;
+      margin-top: 20px;
+    }
+
+    .signature {
+      margin-top: 30px;
+      font-family: "Dancing Script", cursive;
+      font-size: 26px;
+      color: #7a3b34;
+    }
+
+    button {
+      margin-top: 25px;
+      background: #9b5f4d;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #b36e5a;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="letter">
+    <h1>Untuk Ippang Turner 💌</h1>
+    <p>
+      Selamat ulang tahun sweetman.<br>
+      Panjang umur dan sehat selalu.<br>
+      I love you. 💖
+    </p>
+    <div class="signature">— Dari seseorang yang mencintaimu 🥀</div>
+    <button onclick="kembali()">⬅ Kembali ke Awal</button>
+  </div>
+
+  <script>
+    function kembali() {
+      document.body.style.opacity = "0";
+      setTimeout(() => {
+        window.location.href = 'index.html';
+      }, 800);
+    }
+  </script>
+</body>
+</html>
